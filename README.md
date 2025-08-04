@@ -1,5 +1,5 @@
 # Piano_game
-A simple virtual piano built in Python using Pygame, allowing users to play notes via keyboard keys.
+A Python based-simple virtual piano built in using Pygame, allowing users to play notes via keyboard keys.
 
 ## Features
 - Play notes via keyboard keys or on-screen buttons
